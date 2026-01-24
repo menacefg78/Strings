@@ -1,4 +1,4 @@
-# Music Chat Application
+# Strings
 
 A real-time music social platform built with Next.js, featuring forums, direct messaging, and notifications.
 
