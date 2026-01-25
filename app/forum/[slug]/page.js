@@ -42,7 +42,7 @@ export default async function Page({ params }) {
         <div className="text-center">
           <div className="text-6xl mb-4">🎵</div>
           <h1 className="text-4xl font-bold text-gray-900 mb-4">Forum Not Found</h1>
-          <p className="text-gray-600 mb-8">This forum doesn't exist yet.</p>
+          <p className="text-gray-600 mb-8">This forum doesn&apos;t exist yet.</p>
           <Link
             href="/forums"
             className="px-6 py-3 bg-gradient-to-r from-purple-600 to-blue-600 text-white rounded-full font-semibold hover:shadow-lg transform hover:scale-105 transition-all duration-300"

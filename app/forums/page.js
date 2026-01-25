@@ -315,10 +315,10 @@ export default function Forums() {
       <section className="py-12 sm:py-16 bg-gradient-to-r from-blue-700 via-cyan-600 to-blue-700">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-2xl sm:text-3xl font-bold text-white mb-3 sm:mb-4">
-            Can't find your genre?
+            Can&apos;t find your genre?
           </h2>
           <p className="text-sm sm:text-lg text-white/90 mb-6 sm:mb-8">
-            Suggest a new forum category and we'll consider adding it!
+            Suggest a new forum category and we&apos;ll consider adding it!
           </p>
           <button className="px-6 sm:px-8 py-3 sm:py-4 bg-[#0a0a0f] text-white rounded-full font-semibold text-sm sm:text-lg shadow-xl hover:shadow-2xl transform hover:scale-105 transition-all duration-300 border border-blue-500/30">
             Suggest a Forum

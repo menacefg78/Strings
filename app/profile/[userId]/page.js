@@ -177,7 +177,7 @@ export default function UserProfilePage() {
             User Not Found
           </h2>
           <p className="text-gray-400 mb-6">
-            This user profile doesn't exist or has been removed.
+            This user profile doesn&apos;t exist or has been removed.
           </p>
           <Link
             href="/users"

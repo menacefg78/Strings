@@ -70,7 +70,7 @@ export default function FollowersPage() {
                 No Followers Yet
               </h2>
               <p className="text-gray-400 mb-6">
-                When someone follows this user, they'll appear here.
+                When someone follows this user, they&apos;ll appear here.
               </p>
               <Link
                 href="/users"

@@ -3,6 +3,7 @@
 import { useUser } from "@clerk/nextjs";
 import { useState, useEffect } from "react";
 import { useRouter } from "next/navigation";
+import Link from "next/link";
 
 export default function SyncUserPage() {
   const { isLoaded, isSignedIn, user } = useUser();
@@ -136,12 +137,12 @@ export default function SyncUserPage() {
         )}
 
         <div className="mt-6">
-          <a
+          <Link
             href="/messages"
             className="text-purple-400 hover:text-purple-300"
           >
             → Go to Messages
-          </a>
+          </Link>
         </div>
       </div>
     </div>

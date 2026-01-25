@@ -328,7 +328,7 @@ export default function MessagesPage() {
               No messages yet
             </h3>
             <p className="text-gray-400 mb-6">
-              Start a conversation by visiting a user's profile
+              Start a conversation by visiting a user&apos;s profile
             </p>
             <Link
               href="/users"

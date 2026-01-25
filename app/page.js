@@ -296,7 +296,7 @@ export default function HomePage() {
                   </svg>
                 </div>
                 <p className="text-gray-300 mb-6 leading-relaxed italic text-sm sm:text-base">
-                  "{testimonial.quote}"
+                  &quot;{testimonial.quote}&quot;
                 </p>
                 <div className="border-t border-blue-500/20 pt-4">
                   <p className="font-semibold text-white">{testimonial.author}</p>
